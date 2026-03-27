@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1 {
+    color: brown;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: burlywood;
+    color: aliceblue;
+    border: nome;
+    cursor: pointer;
+}
